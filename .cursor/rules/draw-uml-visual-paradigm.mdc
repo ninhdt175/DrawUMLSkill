@@ -1,0 +1,11 @@
+---
+description: Draw Visual Paradigm style UML and ERD diagrams as PNG images using Python and Pillow (#7ACFF5 on #FFFFFF, Java Dialog font).
+globs:
+alwaysApply: false
+---
+
+When the user asks to draw, generate, or modify UML or ERD diagrams (Use Case, Class, Sequence, ERD, Package, Component, Deployment, Activity, or State):
+
+1. Read and follow `skills/draw-uml-visual-paradigm/SKILL.md` and `skills/draw-uml-visual-paradigm/references/diagram-spec.md`.
+2. Render PNGs via `skills/draw-uml-visual-paradigm/scripts/uml_engine.py` (strict `#FFFFFF` / `#7ACFF5` / `#000000` palette, Java `Dialog` sans-serif font, no embedded title/footer/watermark).
+3. Verify every PNG with `python skills/draw-uml-visual-paradigm/scripts/verify_uml.py <output_path>` and visually inspect the image before responding.

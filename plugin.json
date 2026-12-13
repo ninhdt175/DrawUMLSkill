@@ -1,0 +1,11 @@
+{
+  "name": "draw-uml-visual-paradigm",
+  "displayName": "Draw UML Visual Paradigm",
+  "description": "Universal Agent Skill for drawing Visual Paradigm style UML and ERD diagrams (#7ACFF5 on #FFFFFF, Java Dialog font) using Python and Pillow.",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Vẽ biểu đồ Use Case chuẩn Visual Paradigm có kế thừa tác nhân và extension points",
+    "Vẽ biểu đồ lớp thiết kế và biểu đồ trình tự BCE theo chuẩn Visual Paradigm",
+    "Vẽ ERD, biểu đồ gói và biểu đồ triển khai 3 tầng J2EE bằng Python Pillow"
+  ]
+}

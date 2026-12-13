@@ -1,0 +1,13 @@
+{
+  "name": "draw-uml-visual-paradigm",
+  "version": "1.0.0",
+  "description": "Draw pixel-accurate Visual Paradigm style UML and ERD diagrams (Use Case, Class, Sequence, ERD, Package, Component, Deployment) as PNGs using Python and Pillow.",
+  "author": {
+    "name": "ninhdt175",
+    "url": "https://github.com/ninhdt175"
+  },
+  "repository": "https://github.com/ninhdt175/DrawUMLSkill",
+  "license": "MIT",
+  "keywords": ["uml", "visual-paradigm", "erd", "diagrams", "pillow", "python", "pttkhttt"],
+  "skills": "./skills/"
+}

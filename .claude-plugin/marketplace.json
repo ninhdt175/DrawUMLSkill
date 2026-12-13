@@ -1,0 +1,19 @@
+{
+  "name": "draw-uml-skill",
+  "owner": {
+    "name": "ninhdt175",
+    "url": "https://github.com/ninhdt175"
+  },
+  "metadata": {
+    "description": "Universal Visual Paradigm UML & ERD drawing skill for AI coding agents",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "draw-uml-visual-paradigm",
+      "source": "./",
+      "description": "Draw pixel-accurate Visual Paradigm style UML and ERD diagrams as PNGs using Python and Pillow.",
+      "version": "1.0.0"
+    }
+  ]
+}
